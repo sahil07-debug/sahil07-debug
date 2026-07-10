@@ -19,7 +19,6 @@ const sahil = {
     title: "IT Student @ NSUT",
     stack: ["C++", "Java", "Python", "SQL", "HTML", "CSS", "JavaScript"],
     launchedProjects: ["Student Performance Analysis", "Random Password Generator"],
-    focus: ["Data Structures & Algorithms", "Machine Learning", "Generative AI"],
-    status: "Prepping for GSoC 2026",
-    openTo: "Software Engineering / ML Internships (June 2026)"
+    focus: ["Data Structures & Algorithms", "Machine Learning", "Generative AI",],
+
 };
